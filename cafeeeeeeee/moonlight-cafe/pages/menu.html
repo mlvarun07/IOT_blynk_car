@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#f5f0e7">
+  <meta name="description" content="Explore the Moonlight Cafe menu: espresso, slow coffee, pastries, and seasonal plates.">
+  <title>Our menu — Moonlight Cafe</title>
+  <link rel="icon" href="../assets/icons/moon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/responsive.css"><link rel="stylesheet" href="../css/animations.css">
+  <script src="../js/navigation.js" defer></script><script src="../js/cart.js" defer></script><script src="../js/menu.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="../index.html"><img src="../assets/icons/moon.svg" alt="" width="34" height="34"><span>moonlight<span class="brand-small">CAFE & ROASTERY</span></span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="primary-nav" class="primary-nav" aria-label="Main navigation"><a href="../index.html">Home</a><a class="active" href="menu.html">Our menu</a><a href="about.html">Our story</a><a href="contact.html">Find us</a></nav>
+    <div class="header-actions"><a class="cart-link" href="#menu-items" aria-label="Your bag"><span aria-hidden="true">Bag</span><span class="cart-count" aria-live="polite">0</span></a><a class="button button-dark header-book" href="reservation.html">Book a table <span aria-hidden="true">↗</span></a></div>
+  </header>
+  <main>
+    <section class="page-hero menu-hero"><p class="eyebrow"><span class="eyebrow-line"></span> GOOD THINGS, MADE HERE</p><h1>A menu for<br><em>taking your time.</em></h1><p>Something comforting, something new, and always made with care.</p><div class="page-hero-image" role="img" aria-label="Freshly poured coffee ready to enjoy"></div></section>
+    <section id="menu-items" class="menu-section section-wrap">
+      <div class="menu-toolbar"><div class="filter-list" role="group" aria-label="Filter menu"><button class="filter-button active" type="button" data-filter="all" aria-pressed="true">Everything</button><button class="filter-button" type="button" data-filter="coffee" aria-pressed="false">Coffee</button><button class="filter-button" type="button" data-filter="tea" aria-pressed="false">Not coffee</button><button class="filter-button" type="button" data-filter="food" aria-pressed="false">Something to eat</button></div><p>MADE FRESH, EVERY DAY <span>✳</span></p></div>
+      <div class="menu-grid">
+        <article class="menu-item" data-category="coffee"><div class="menu-item-image menu-latte"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Honey oat latte</h2><span>$5.50</span></div><p>Double espresso, steamed oat milk, wildflower honey.</p><button class="add-to-bag" type="button" data-id="honey-oat-latte" data-name="Honey oat latte" data-price="5.5">Add to bag <span aria-hidden="true">+</span></button></div></article>
+        <article class="menu-item" data-category="coffee"><div class="menu-item-image menu-flatwhite"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Little flat white</h2><span>$4.50</span></div><p>Two shots, silky milk, just the right size.</p><button class="add-to-bag" type="button" data-id="little-flat-white" data-name="Little flat white" data-price="4.5">Add to bag <span aria-hidden="true">+</span></button></div></article>
+        <article class="menu-item" data-category="coffee"><div class="menu-item-image menu-coldbrew"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Night owl cold brew</h2><span>$4.75</span></div><p>Our house blend, slow steeped for 18 hours.</p><button class="add-to-bag" type="button" data-id="night-owl-cold-brew" data-name="Night owl cold brew" data-price="4.75">Add to bag <span aria-hidden="true">+</span></button></div></article>
+        <article class="menu-item" data-category="tea"><div class="menu-item-image menu-matcha"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Garden matcha</h2><span>$5.75</span></div><p>Bright ceremonial matcha, whisked to order.</p><button class="add-to-bag" type="button" data-id="garden-matcha" data-name="Garden matcha" data-price="5.75">Add to bag <span aria-hidden="true">+</span></button></div></article>
+        <article class="menu-item" data-category="food"><div class="menu-item-image menu-bun"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Brown butter morning bun</h2><span>$4.25</span></div><p>Flaky, cinnamon-dusted, finished with sea salt.</p><button class="add-to-bag" type="button" data-id="morning-bun" data-name="Morning bun" data-price="4.25">Add to bag <span aria-hidden="true">+</span></button></div></article>
+        <article class="menu-item" data-category="food"><div class="menu-item-image menu-toast"></div><div class="menu-item-body"><div class="menu-item-title"><h2>Avocado on sourdough</h2><span>$9.50</span></div><p>Whipped avocado, lemon, chili oil, crunchy seeds.</p><button class="add-to-bag" type="button" data-id="avocado-sourdough" data-name="Avocado on sourdough" data-price="9.5">Add to bag <span aria-hidden="true">+</span></button></div></article>
+      </div>
+      <p class="menu-note">Oat, almond, and soy milk available. Please tell us about any allergies — we’re happy to help.</p>
+      <div class="bag-notice" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="../index.html"><img src="../assets/icons/moon.svg" alt="" width="30" height="30"><span>moonlight<span class="brand-small">CAFE & ROASTERY</span></span></a><p>Made for the little moments. <span>© 2026 Moonlight Cafe</span></p><div class="footer-links"><a href="contact.html">Contact</a><a href="reservation.html">Reservations</a><a href="menu.html">Menu</a></div></footer>
+</body>
+</html>
